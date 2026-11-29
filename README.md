@@ -43,10 +43,6 @@ Currently exploring **WebGL, geospatial interfaces, and data visualization**, mo
 <h2 align="center">GitHub Activity</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=kungnawanghin&amp;theme=dark&amp;background=0D1117&amp;hide_border=true&amp;ring=C9D1D9&amp;fire=C9D1D9&amp;currStreakLabel=C9D1D9" alt="GitHub contribution streak for kungnawanghin" width="70%">
-</p>
-
-<p align="center">
   <img src="https://ghchart.rshah.org/8b949e/kungnawanghin" width="100%" alt="GitHub contribution history for kungnawanghin">
 </p>
 
