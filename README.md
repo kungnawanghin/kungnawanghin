@@ -1,49 +1,82 @@
-<h1 align="center">Hey, I'm PKNQR 👋</h1>
-<h3 align="center">Interactive Web · Data Visualization · Maps &amp; 3D</h3>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=20&amp;pause=1600&amp;color=C9D1D9&amp;center=true&amp;vCenter=true&amp;width=720&amp;height=55&amp;lines=Making+data+something+you+can+explore.;Building+interactive+worlds+on+the+web.;Learning+by+making+things." width="100%" alt="Making data something you can explore. Building interactive worlds on the web. Learning by making things.">
+  <img src="assets/ascii-hand.png" alt="Banner" width="100%">
 </p>
 
-<h2 align="center">A little about my work</h2>
+<h1 align="center">Hi 👋, I'm PKNQR</h1>
 
-I build web apps that turn real data into something you can explore — through maps, dashboards, and interactive 3D experiences.
-
-My projects range from a globe powered by World Bank data to Bangkok weather analytics, a miniature rail atlas, and a GPA tracker. I enjoy connecting the data behind a project with the details people see and interact with.
-
-Currently exploring **WebGL, geospatial interfaces, and data visualization**, mostly with **TypeScript, React, and Next.js**.
-
-<h2 align="center">Selected projects</h2>
-
-| Project | What I'm building |
-| :--- | :--- |
-| [World in Motion](https://github.com/kungnawanghin/world-in-motion) | An interactive 3D globe for exploring global data over time. [Visit ↗](https://worldinmotion.vercel.app/) |
-| [Beyond the Forecast](https://github.com/kungnawanghin/weather-analytics-platform) | Weather maps and analytics for Bangkok and nearby provinces. [Visit ↗](https://weather-analytics-platform.vercel.app/) |
-| [Bangkok Rail Atlas](https://github.com/kungnawanghin/bangkok-rail-atlas) | A miniature 3D view of Bangkok's rail network, built with MapLibre and Three.js. |
-| [ICT GPA Tracker](https://github.com/kungnawanghin/ict-gpa-tracker) | A tool for tracking grades and academic progress. [Visit ↗](https://ict-gpa-tracker-v5l3.vercel.app/) |
-
-<h2 align="center">Connect</h2>
+<h3 align="center">Interactive Web Developer</h3>
 
 <p align="center">
-  <a href="mailto:kungnawanghin@gmail.com"><img src="https://img.shields.io/badge/EMAIL-171b22?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
-  <a href="https://github.com/kungnawanghin?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-171b22?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="All projects"></a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=22&amp;pause=1200&amp;color=C9D1D9&amp;center=true&amp;vCenter=true&amp;width=700&amp;height=60&amp;lines=%3E+Turning+Data+Into+Experiences;%3E+Building+Interactive+Worlds;%3E+Exploring+Maps+And+3D;%3E+Learning+Through+Projects" alt="Typing SVG" />
 </p>
-
-<h2 align="center">Tech Stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,threejs&amp;theme=dark" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Three.js"><br><br>
-  <img src="https://skillicons.dev/icons?i=python,java,html,css,supabase,postgres,git,vercel&amp;theme=dark" alt="Python, Java, HTML, CSS, Supabase, PostgreSQL, Git, Vercel">
+Building interactive web experiences with real data, maps, and 3D.
 </p>
 
-<h2 align="center">Commit Arcade</h2>
+
+##  <h2 align="center">🚀 About Me </h2>
+
+<img align="right" src="assets/astro-illustration.png" width="280" alt="Developer Illustration"/>
+
+**PKNQR**, here — I build web apps that make data easier to explore.
+
+My projects bring together interactive globes, weather analytics, Bangkok rail maps, and tools for tracking academic progress.
+
+I work mostly with **TypeScript, React, and Next.js**, and I'm exploring **WebGL, Three.js, MapLibre, and data visualization** through hands-on projects.
+
+I like taking an idea, figuring out how it works, and turning it into something people can actually use.
+
+<br clear="right"/>
+
+ <h2 align="center">🤝 Connect</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kungnawanghin/kungnawanghin/output/bomberman-contribution-graph-dark.svg" width="100%" alt="Bomberman playing through my contribution graph">
+  <a href="https://github.com/kungnawanghin">
+    <img src="https://skillicons.dev/icons?i=github" height="45" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:kungnawanghin@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" height="45" />
+  </a>
 </p>
-<p align="right"><sub><a href="https://github.com/abozanona/pacman-contribution-graph">Bomberman engine ↗</a></sub></p>
 
-<br>
+<h2 align="center">💻 Tech Stack</h2>
 
-<p align="center"><samp>build. explore. repeat.</samp></p>
-<p align="center"><sub>Layout inspired by <a href="https://github.com/icecoffie">icecoffie</a> · made for PKNQR.</sub></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,threejs,supabase,postgres,git,github,html,css" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,vercel" height="48" alt="Python, Java and Vercel">
+</p>
+
+<h2 align="center">📊 GitHub Stats</h2>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=kungnawanghin&theme=city_lights&hide_border=false&border_radius=5" height="150"/>
+
+</div>
+
+<h2 align="center">📈 Activity Graph</h2>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kungnawanghin&bg_color=1F242C&color=E6EDF3&line=3B82F6&point=58A6FF&area=true&hide_border=true&radius=16" alt="Activity Graph"/>
+</p>
+
+### 
+<h2 align="center">⌘ Commit Activity</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kungnawanghin/kungnawanghin/output/bomberman-contribution-graph-dark.svg">
+</p>
+
+<h2 align="center">⌘ Philosophy</h2>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer Quote"/>
+</p>
+
+
+<p align="center"><sub>Layout and artwork adapted from <a href="https://github.com/midnightshady/midnightshady">midnightshady</a>.</sub></p>
