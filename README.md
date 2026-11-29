@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/pknqr-space.png" width="100%" alt="PKNQR — astronaut exploring a world of data, maps and 3D">
-</p>
-
 <h1 align="center">Hey, I'm PKNQR 👋</h1>
 <h3 align="center">Interactive Web · Data Visualization · Maps &amp; 3D</h3>
 
