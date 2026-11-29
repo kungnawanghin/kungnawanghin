@@ -62,7 +62,7 @@ I like taking an idea, figuring out how it works, and turning it into something 
 <h2 align="center">📈 Activity Graph</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kungnawanghin&bg_color=1F242C&color=E6EDF3&line=3B82F6&point=58A6FF&area=true&hide_border=true&radius=16" alt="Activity Graph"/>
+  <img src="https://ghchart.rshah.org/3b82f6/kungnawanghin" alt="Activity Graph"/>
 </p>
 
 ### 
