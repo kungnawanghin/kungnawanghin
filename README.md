@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/ascii-hand.png" alt="Banner" width="100%">
-</p>
-
 <h1 align="center">Hi 👋, I'm PKNQR</h1>
 
 <h3 align="center">Interactive Web Developer</h3>
