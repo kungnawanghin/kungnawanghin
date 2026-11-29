@@ -55,12 +55,6 @@ I like taking an idea, figuring out how it works, and turning it into something 
 
 </div>
 
-<h2 align="center">📈 Activity Graph</h2>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/3b82f6/kungnawanghin" alt="Activity Graph"/>
-</p>
-
 ### 
 <h2 align="center">⌘ Commit Activity</h2>
 
