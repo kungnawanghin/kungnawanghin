@@ -36,12 +36,6 @@ Currently exploring **WebGL, geospatial interfaces, and data visualization**, mo
   <img src="https://skillicons.dev/icons?i=python,java,html,css,supabase,postgres,git,vercel&amp;theme=dark" alt="Python, Java, HTML, CSS, Supabase, PostgreSQL, Git, Vercel">
 </p>
 
-<h2 align="center">GitHub Activity</h2>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/8b949e/kungnawanghin" width="100%" alt="GitHub contribution history for kungnawanghin">
-</p>
-
 <h2 align="center">Commit Arcade</h2>
 
 <p align="center">
